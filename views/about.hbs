@@ -8,25 +8,21 @@
   </p>
 
 
-<div class="ui centered card">
+<div class="ui cards">
+  
+  {{#each employees}}
+  <div class="card">
+   
   <div class="image">
-    <img src="{{emps.image}}">
+    <img src="{{image}}">
   </div>
+
   <div class="content">
-    <a class="header">{{emps.fullname}}</a>
-    <div class="meta">
-      <span class="date">Joined in {{emps.joined}}</span>
+    <a class="header">{{fullname}}</a>
     </div>
-    <div class="description">
-      {{emps.name}} is an {{emps.job}} living in {{emps.city}}.
-    </div>
+
   </div>
-  <div class="extra content">
-    <a>
-      <i class="user icon"></i>
-      {{emps.mates}} contacts
-    </a>
-  </div>
+  {{/each}}
 </div>
 
 </section>
